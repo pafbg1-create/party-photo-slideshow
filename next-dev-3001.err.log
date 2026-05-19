@@ -1,0 +1,18 @@
+Unable to load slideshow party: {
+  code: 'TEST',
+  error: {
+    code: 'PGRST116',
+    details: 'The result contains 0 rows',
+    hint: null,
+    message: 'Cannot coerce the result to a single JSON object'
+  }
+}
+Unable to load slideshow party: {
+  code: 'TEST',
+  error: {
+    code: 'PGRST116',
+    details: 'The result contains 0 rows',
+    hint: null,
+    message: 'Cannot coerce the result to a single JSON object'
+  }
+}
